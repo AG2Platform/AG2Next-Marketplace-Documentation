@@ -1,4 +1,4 @@
-# 🚀 Agent Workbench — User Guide
+# 🚀 AG2Next — User Guide
 
 Welcome! This guide walks you through the app **as an end-user**—no code spelunking required. You’ll learn how to create agents, browse jobs, run workflows (attempts), and view results. Everything here is optimized for readability.
 
